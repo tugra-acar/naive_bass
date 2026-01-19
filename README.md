@@ -1,4 +1,4 @@
-# Tunes Duel ♪  
+# Niave Bass Music Recommender and Analyzer Algorithm ♪  
 ## Bayesian & Vector-Based Music Recommendation Engine
 
 This repository contains an academic **music recommendation system** developed using
